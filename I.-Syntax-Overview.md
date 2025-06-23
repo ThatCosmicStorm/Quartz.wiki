@@ -1,6 +1,4 @@
-# I. Syntax Overview
-
-## I.A. Pipe-Based Composition
+# I.A. Pipe-Based Composition
 
 - The foundation of Quartz is pipe-based composition using the `>>` operator.
 - It elegantly passes data "through the pipe."
@@ -29,7 +27,7 @@ print(str)
 print("hello".strip().upper())
 ```
 
-## I.B. Defining Functions
+# I.B. Defining Functions
 
 ``` qrtz
 ```
