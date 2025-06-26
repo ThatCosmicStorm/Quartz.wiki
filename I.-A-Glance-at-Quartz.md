@@ -190,3 +190,5 @@ num
 ## I.H. Before Moving On
 
 - There are a lot of concepts briefly covered here, but there is a lot more depth to be had.
+- This page is ***definitely*** going to be revisited and changed *a lot*.
+  - Quartz won't be solid (or crystal) for *a while*.
