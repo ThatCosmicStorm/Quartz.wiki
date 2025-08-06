@@ -58,9 +58,9 @@ append([], ".")
 
 ## I.B. Variables
 
-### I.B.1. Initialization
+### I.B.1. Binding
 
-- Variables and constants are initialized using `=`.
+- You can bind a value to a variable using `=`.
   - Use *all caps* to convey a constant.
 
 ``` qrtz
@@ -81,19 +81,19 @@ NUM = 5                // All caps case makes it a constant
 :> print
 ```
 
-### I.B.2. Reassignment
+### I.B.2. Assignment
 
-- Reassigning a variable's value is done with `<-`.
-  - A constant cannot be reassigned.
+- Assigning a new value to a variable is done with `<-`.
+  - A constant cannot be assigned a new value.
 
 ``` qrtz
-username <- "Jane"     // Variable reassigned the value `"Jane"`
-NUM <- 10              // ERROR: Cannot reassign a constant
+username <- "Jane"     // Variable assigned the value `"Jane"`
+NUM <- 10              // ERROR: Cannot assign to a constant
 ```
 
 #### I.B.2.a. Pipelines
 
-- To take the result of a pipeline and reassign it to a variable...
+- To take the result of a pipeline and assign it to a variable...
   - If the variable comes first, `<-` comes before the name.
   - If it's in the middle of a pipeline, `<-` comes after the name.
 
